@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUNÉA Skin is a premium skincare landing page for clean, natural, and elegant beauty essentials.">
+  <title>LUNÉA Skin | Premium Natural Skincare</title>
+
+  <!-- Google Fonts: Playfair Display for headings and Poppins for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome icons for navigation, cards, routine, and footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top announcement bar -->
+  <div class="announcement" role="banner">
+    <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+    <span>Free Shipping on Orders Over RM150</span>
+  </div>
+
+  <!-- Transparent sticky navigation -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="LUNÉA Skin home">
+        <span>LUNÉA</span>
+        <small>SKIN</small>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions" aria-label="Shopping shortcuts">
+        <a href="#shop" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#contact" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+        <a href="#shop" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content fade-up">
+          <p class="eyebrow">Clean Beauty Rituals</p>
+          <h1>Discover Your<br><span>Natural Glow</span></h1>
+          <p class="hero-copy">
+            Skincare designed with clean ingredients to nourish, hydrate, and protect every skin type.
+          </p>
+
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#shop">SHOP NOW</a>
+            <a class="btn btn-secondary" href="#shop">EXPLORE COLLECTION</a>
+          </div>
+
+          <ul class="hero-badges" aria-label="Product highlights">
+            <li><i class="fa-brands fa-pagelines" aria-hidden="true"></i><span>Natural<br>Ingredients</span></li>
+            <li><i class="fa-solid fa-shield-heart" aria-hidden="true"></i><span>Dermatologist<br>Tested</span></li>
+            <li><i class="fa-solid fa-feather" aria-hidden="true"></i><span>Cruelty<br>Free</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestselling product cards -->
+    <section class="section products" id="shop" aria-labelledby="bestsellers-title">
+      <div class="container">
+        <div class="section-heading fade-up">
+          <h2 id="bestsellers-title">OUR BESTSELLERS</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card fade-up">
+            <div class="product-image">
+              <img src="cleanser.jpeg">
+            </div>
+            <div class="product-info">
+              <h3>Hydrating Cleanser</h3>
+              <p>RM 89.00</p>
+              <div class="rating" aria-label="Rated 5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <span>(128)</span>
+              </div>
+              <a class="btn btn-card" href="#contact">Add to Cart</a>
+            </div>
+          </article>
+
+          <article class="product-card fade-up delay-1">
+            <div class="product-image">
+              <img src="serum1.jpeg">
+            </div>
+            <div class="product-info">
+              <h3>Vitamin C Serum</h3>
+              <p>RM 129.00</p>
+              <div class="rating" aria-label="Rated 5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <span>(96)</span>
+              </div>
+              <a class="btn btn-card" href="#contact">Add to Cart</a>
+            </div>
+          </article>
+
+          <article class="product-card fade-up delay-2">
+            <div class="product-image">
+              <img src="serum2.jpeg">
+            </div>
+            <div class="product-info">
+              <h3>Hyaluronic Essence</h3>
+              <p>RM 119.00</p>
+              <div class="rating" aria-label="Rated 5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <span>(112)</span>
+              </div>
+              <a class="btn btn-card" href="#contact">Add to Cart</a>
+            </div>
+          </article>
+
+          <article class="product-card fade-up delay-3">
+            <div class="product-image">
+              <img src="cream.jpeg">
+            </div>
+            <div class="product-info">
+              <h3>Barrier Repair Cream</h3>
+              <p>RM 139.00</p>
+              <div class="rating" aria-label="Rated 5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <span>(78)</span>
+              </div>
+              <a class="btn btn-card" href="#contact">Add to Cart</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-action">
+          <a class="btn btn-secondary" href="#shop">VIEW ALL PRODUCTS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand benefits -->
+    <section class="section features" id="ingredients" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-heading fade-up">
+          <h2 id="features-title">WHY CHOOSE LUNÉA</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card fade-up">
+            <i class="fa-brands fa-pagelines" aria-hidden="true"></i>
+            <h3>Natural Ingredients</h3>
+            <p>Made with clean, plant-based ingredients that are gentle on your skin.</p>
+          </article>
+          <article class="feature-card fade-up delay-1">
+            <i class="fa-solid fa-droplet" aria-hidden="true"></i>
+            <h3>Deep Hydration</h3>
+            <p>Layered moisture support for a soft, calm, and supple complexion.</p>
+          </article>
+          <article class="feature-card fade-up delay-2">
+            <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+            <h3>Dermatologist Tested</h3>
+            <p>Carefully developed for sensitive, dry, and combination skin types.</p>
+          </article>
+          <article class="feature-card fade-up delay-3">
+            <i class="fa-solid fa-feather" aria-hidden="true"></i>
+            <h3>Cruelty Free</h3>
+            <p>Thoughtful formulas created without animal testing or harsh fillers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <div class="about-image fade-up">
+          <video src="about.mp4" autoplay muted loop playsinline aria-label="Premium LUNÉA skincare products in a soft editorial video"></video>
+        </div>
+
+        <div class="about-content fade-up delay-1">
+          <p class="eyebrow">Our Story</p>
+          <h2 id="about-title">About LUNÉA</h2>
+          <p>
+            LUNÉA was created for skin that needs calm, consistent care. Our formulas pair botanical ingredients with modern skin science to support a luminous barrier, soft texture, and a ritual that feels beautifully effortless.
+          </p>
+          <a class="btn btn-secondary" href="#contact">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daily routine timeline -->
+    <section class="section routine" aria-labelledby="routine-title">
+      <div class="container">
+        <div class="section-heading fade-up">
+          <h2 id="routine-title">YOUR DAILY ROUTINE</h2>
+        </div>
+
+        <div class="routine-grid">
+          <article class="routine-step fade-up">
+            <i class="fa-solid fa-pump-soap" aria-hidden="true"></i>
+            <span>Step 1</span>
+            <h3>Cleanse</h3>
+            <p>Cleanse away dirt and impurities.</p>
+          </article>
+          <article class="routine-step fade-up delay-1">
+            <i class="fa-solid fa-bottle-droplet" aria-hidden="true"></i>
+            <span>Step 2</span>
+            <h3>Treat</h3>
+            <p>Use targeted serums to address skin concerns.</p>
+          </article>
+          <article class="routine-step fade-up delay-2">
+            <i class="fa-solid fa-jar" aria-hidden="true"></i>
+            <span>Step 3</span>
+            <h3>Moisturise</h3>
+            <p>Lock in moisture and strengthen your skin barrier.</p>
+          </article>
+          <article class="routine-step fade-up delay-3">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span>Step 4</span>
+            <h3>Protect</h3>
+            <p>Shield your skin from UV and environmental damage.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer testimonials -->
+    <section class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-heading fade-up">
+          <h2 id="testimonials-title">WHAT OUR CUSTOMERS SAY</h2>
+        </div>
+
+        <div class="testimonial-shell fade-up">
+          <button class="slider-arrow" type="button" aria-label="Previous review">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <div class="rating" aria-label="Rated 5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>"My skin feels smoother and more hydrated after just one week!"</blockquote>
+              <p>- Emily</p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="rating" aria-label="Rated 5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>"The serum absorbs quickly and leaves my skin glowing."</blockquote>
+              <p>- Sarah</p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="rating" aria-label="Rated 5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>"Simple routine, amazing results. Highly recommended!"</blockquote>
+              <p>- Chloe</p>
+            </article>
+          </div>
+
+          <button class="slider-arrow" type="button" aria-label="Next review">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="slider-dots" aria-hidden="true">
+          <span class="active"></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter section -->
+    <section class="newsletter" id="contact" aria-labelledby="newsletter-title">
+      <div class="container newsletter-inner fade-up">
+        <div class="newsletter-title">
+          <h2 id="newsletter-title">STAY<br>CONNECTED</h2>
+        </div>
+        <p>Be the first to receive skincare tips, exclusive offers, and new product launches.</p>
+        <form class="newsletter-form" action="#" method="post">
+          <label for="email">Email address</label>
+          <input id="email" type="email" name="email" placeholder="Enter your email address" required>
+          <button class="btn btn-primary" type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury minimal footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home" aria-label="LUNÉA Skin home">
+          <span>LUNÉA</span>
+          <small>SKIN</small>
+        </a>
+        <p>Clean, elegant skincare created for daily rituals and naturally luminous skin.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#ingredients">Ingredients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Customer Care</h2>
+        <ul>
+          <li><a href="#contact">FAQ</a></li>
+          <li><a href="#contact">Shipping &amp; Delivery</a></li>
+          <li><a href="#contact">Returns &amp; Refunds</a></li>
+          <li><a href="#contact">Terms &amp; Conditions</a></li>
+          <li><a href="#contact">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <address>
+        <h2>Contact Information</h2>
+        <a href="mailto:hello@luneaskin.com"><i class="fa-regular fa-envelope"></i> hello@luneaskin.com</a>
+        <a href="tel:0312345678"><i class="fa-solid fa-phone"></i> 03-12345678</a>
+        <span><i class="fa-solid fa-location-dot"></i> D-29-01, Megan Legasi,<br>No.357, Jalan Kelang Lama,<br>58000 WP Kuala Lumpur.</span>
+      </address>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 LUNÉA Skin. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
